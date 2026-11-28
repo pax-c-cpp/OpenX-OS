@@ -1,5 +1,6 @@
 # OpenX
-<img width="1000" height="900" alt="Screenshot From 2026-11-28 13-07-37" src="https://github.com/user-attachments/assets/b5e944a6-7a7e-49bc-8ddd-ca05e22f7f6a" /> <img width="1000" height="900" alt="Screenshot From 2026-11-28 13-06-51" src="https://github.com/user-attachments/assets/97b1e2da-c47f-4535-b486-19d2c4b57bdc" />
+<img width="1332" height="914" alt="Screenshot From 2026-11-28 13-02-56" src="https://github.com/user-attachments/assets/2ccfecbe-bf5c-43fb-9f01-f84e2a1d527c" />
+
 
 
 

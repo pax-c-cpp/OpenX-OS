@@ -1,8 +1,6 @@
 # OpenX
-<img width="1332" height="914" alt="Screenshot From 2026-11-28 13-02-56" src="https://github.com/user-attachments/assets/2ccfecbe-bf5c-43fb-9f01-f84e2a1d527c" />
 
-
-
+<img width="1332" height="914" alt="Screenshot From 2026-11-28 13-07-37" src="https://github.com/user-attachments/assets/450159b2-2041-4bab-bb6f-60b9c05ebdc5" />
 
 **OpenX is an independent Linux operating system project focused on simplicity, efficiency, privacy, and user control.** The project is ready to be presented as an established OS project, with a defined identity, repository, license, technical direction, and documentation.
 

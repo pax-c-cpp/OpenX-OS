@@ -12,18 +12,18 @@ OpenX brings together selected upstream components into a cohesive Linux system 
 
 | Component | Current choice |
 |---|---|
-| Base root filesystem | Alpine Mini RootFS |
-| Kernel | custom linux 6.18.65 |
-| C library | musl |
-| Basic utilities | BusyBox |
-| Init and service manager | OpenRC|
-| Package manager | Alpine `apk` |
+| Base root filesystem | Indie OpenX rootfs |
+| Kernel | linux 6.18.65 |
+| C library | Glibc |
+| Basic utilities | Gnu CoreUtlis |
+| Init and service manager | runit |
+| Package manager | Xbps |
 | Display server | Xorg (X11) |
 | Window manager | IceWM |
-| Display manager | LXDM |
+| Display manager | LightDM |
 | Web browser | epiphany |
 
-OpenX have its own kernel now!!!!
+# OpenX have its own kernel now!!!!
 
 ## Project principles
 
@@ -42,3 +42,19 @@ OpenX is ready as a project and can be presented, documented, and developed unde
 the system is getting developed by one person so please i wish that if you can contat
 me in telegram : pax1c1cpp , or email me on gmail : tfstcddgvdrt@gmail.com
 any pull request or any help to the project will be accepted for sure  
+
+# OpenX Needs help
+
+by just reporting about an issue or any thing else on the system it would be so helpful 
+so we can make the system go better with updates and more stable and well documented for 
+new and advanced users!
+
+# future plans
+
+we are planing to rename and make a new identity for OpenX to be named as "IMUX64 Gnu/Linux"
+and make its own tools like Gill GIGA (An Text editor from an old project of our) and xfetch
+and its one coreutilies! so any help you might help the project keep going .
+
+# for you 
+
+this system is made by only 1 Dev so bugs are gonna be wild 

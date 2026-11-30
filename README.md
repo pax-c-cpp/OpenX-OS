@@ -53,7 +53,7 @@ new and advanced users!
 
 we are planing to rename and make a new identity for OpenX to be named as "IMUX64 Gnu/Linux"
 and make its own tools like Gill GIGA (An Text editor from an old project of our) and xfetch
-and its one coreutilies! so any help you might help the project keep going .
+and its one coreutilies! so any help you do might make the project keep going .
 
 # for you 
 

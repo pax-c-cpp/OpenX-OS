@@ -21,10 +21,12 @@ OpenX brings together selected upstream components into a cohesive Linux system 
 | Display server | Xorg (X11) |
 | Window manager | IceWM |
 | Display manager | LightDM |
-| Web browser | epiphany |
+| Web browser | Firefox-ESR |
+| Shell | Bash |
+| Filesystem | EROFS |
 
 # OpenX have its own kernel now!!!!
-
+After OpenX was using other kernel now it use its own one 
 ## Project principles
 
 - **Simplicity:** prefer clear system structure and understandable configuration.

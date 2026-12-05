@@ -1,8 +1,9 @@
 # IMUX
 
-<img width="480" height="480" alt="logo" src="https://github.com/user-attachments/assets/1f0722b4-b408-4609-89e5-93ff4dce8eef" />
+<img width="1920" height="1080" alt="Screenshot_2026-12-05_05-04-48" src="https://github.com/user-attachments/assets/c3c3408a-d51d-4ba9-91a7-d99888f92e82" />
 
-![IMUX64](https://img.shields.io/badge/IMUX64-GNU/Linux-blue)
+
+![IMUX64](https://img.shields.io/badge/IMUX64-GNU/Linux-blue) 
 
 **IMUX64 is an independent Linux operating system project focused on simplicity, efficiency, privacy, and user control.** The project is ready to be presented as an established OS project, with a defined identity, repository, license, technical direction, and documentation.
 
